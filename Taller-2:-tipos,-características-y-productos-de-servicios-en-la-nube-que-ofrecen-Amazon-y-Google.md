@@ -1,0 +1,1 @@
+Amazon y google son dos de las mas grandes empresas que han incursionado en el mundo 
