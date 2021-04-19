@@ -45,3 +45,10 @@ Los siguientes servicios se basan en el almacenamiento y organización de datos
 - AS Data Exchange 
 ### Analisis predictivo y aprendizaje automatico
 - Amazon Sage Maker
+
+# Google 
+## Tipos 
+### IaaS
+
+### PaaS
+### SaaS
