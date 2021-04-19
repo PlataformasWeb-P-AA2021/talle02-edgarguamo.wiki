@@ -25,11 +25,23 @@ Análisis:
 - Amazon Redshift: Alamacen de Información, el cual es empleado para albergar lagunas de datos e información ya esta estructurada o no. Emplea el lenguaje de consulta Amazon S3
 - Amazon Kinesis Data Analytics: Herramienta de analisis en tiempo real mediante el empleo del motor de procesamiento de datos Apache Flink. Su principal ventaja frente al resto de servicios es que este no necesita de un servidor que albergue la información ya que la analice apenas se genere. Además de esto, puede adaptarse a aplicaciones desarrolladas en Java, Scala y Python. 
 - Amazon Elasticsearchh Service: Servicio que permite el monitoreo de aplicaciones, puede ser adaptado a servicios externos, pero no ofrece una solución de problemas y en caliente como lo hace con otras herramientas de la compañia. 
-- Amazon Glue DataBrew: 
-
-
-
-
-
-
-
+- Amazon Glue DataBrew: Herramienta de preration y visualización de información que permite la depuración de datos y el empleos de machine learning. Además, cuenta con más de 250 pre-diseños de preparación de información,haciendo que el usuario final no deba ser un conocedor del depurado de datos. 
+### Migración de Datos
+- Amazon Managed Streaming fo Apache Kafka (Amazon MSK): Una de las plataformas de codigo abierto más empleadas a día de hoy es Apache Kafka cuya finalidad es la limpieza y organización de grandes grupos de información, MSK permite el llenado y la puesta en marcha de estas aplicaciones.
+- Amazon Kinesis Data Stream: Herramienta de procesamiento masivo de datos en tiempo real los cuales pueden ser de diversos entornos. Al emplear AWS lamba puede procesar gigabytes de información, además de proveer una capa de seguridad con el cifrado de información empleando KDS y restringiendo el acceso a los datos almacenandolos en Amazon Virutal Private Cloud. 
+- Amazon Kinesis Data Firehose: Carga de grandes cantidades de información en caliente, para su posterior almacenamiento en lagunas de datos o servidores de análisis.
+- Amazon Kinesis Video Streams: Transmisión de archivos de video a dispositivos que esten conectados a alguno servicio de AWS.
+### Lago de Datos:
+Los siguientes servicios se basan en el almacenamiento y organización de datos 
+#### Almacenamiento de objetos: 
+- Amazon S3
+- AWS Lake information
+#### Copias de seguridad y archivos 
+- Amazon S3 Gacier 
+- AWS Backup
+#### Catálgo de Datos
+- AWS Glue
+#### Datos de Terceros 
+- AS Data Exchange 
+### Analisis predictivo y aprendizaje automatico
+- Amazon Sage Maker
