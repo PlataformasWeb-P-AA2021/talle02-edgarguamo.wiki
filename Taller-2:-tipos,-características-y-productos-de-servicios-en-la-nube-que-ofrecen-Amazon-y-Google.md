@@ -1,6 +1,8 @@
 Amazon y Google son dos de las más grandes empresas que han incursionado en el mundo del almacenamiento remoto y prestación los diversos servicios que son necesarios para su mantenimiento, desarrollo y su posteriormente puesta en marcha. Para esto cada empresa genero una serie de servicios que facilitan al desarrollador emplear los recursos que están compañías ponen a disposición. 
 # Amazon
 ![](https://sakurasky.com/images/aws-logo-blog-header.png)
+
+
 La propia compañía denomina a AWS como: 
 >¨una plataforma en la nube más adapta en el mundo, la cual al ofrecer más de 200 servicios integrales de centro de datos a nivel global.¨. (s.f. Amazon).
 
