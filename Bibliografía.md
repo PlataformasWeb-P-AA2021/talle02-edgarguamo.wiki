@@ -1,0 +1,5 @@
+# Bibliografía: 
+- V-Soft Consulting, 2021. Cloud Computing Models. [online] Cdn2.hubspot.net. Available at: <https://cdn2.hubspot.net/hubfs/1629777/A%20Comprehensive%20Guide%20on%20AWS%20as%20SaaS_IaaS_and_PaaS.pdf> [Accessed 18 April 2021].
+-  Amazon Web Service, n.d. Lagos de datos y análisis en AWS - Amazon Web Services. [online] Amazon Web Services, Inc. Available at: <https://aws.amazon.com/es/big-data/datalakes-and-analytics/> [Accessed 18 April 2021].
+- Google Cloud, n.d. Pricing per product  |  Google Cloud. [online] Google Cloud. Available at: <https://cloud.google.com/pricing/list> [Accessed 18 April 2021].
+- Tracey, D., 2020. Who's Using Google Cloud Platform? | Contino | Global Transformation Consultancy. [online] Contino | Global Transformation Consultancy. Available at: <https://www.contino.io/insights/whos-using-google-cloud-platform> [Accessed 18 April 2021].
