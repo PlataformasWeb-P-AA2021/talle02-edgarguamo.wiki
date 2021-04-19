@@ -47,8 +47,30 @@ Los siguientes servicios se basan en el almacenamiento y organización de datos
 - Amazon Sage Maker
 
 # Google 
+
+![](https://www.gstatic.com/devrel-devsite/prod/v361636fe9adc09a35d4071cab3bc6a613653d01c6fde907d9b5c606946d81263/cloud/images/cloud-logo.svg)
+
 ## Tipos 
 ### IaaS
-
+Al igual que Amazon, google oferta un servido con un sistema operativo minimo (windows o linux) con caracteristicas de hardware especificas, la cual deja completa libertad para su manipulación. Como es especificado anteriormente, esta opción solo debe ser contemplada si el equipo de desarrollo tiene conocimiento en la instalación y posterior configuración de software, además de, que las previciones de crecimiento requieran un rápida expansión de los recursos
 ### PaaS
+Al entregar un espacio con los programas y lenguajes necesarios para el proyecto a desarrollar, el equipo de trabajo debe dedicarse a su configuaración antes de poder emplear a cabalidad este entorno. 
 ### SaaS
+Finalmente SaaS da un entorno más amistoso al desarrollador, puesto que además de contar con todo los programas instalados y sus debidas configuraciones, este tiene a su disposisción un panel en el que puede manipular de una manera más simple las caracteristicas de su entorno. 
+
+## Servicios: 
+Dentro de los servicios ofertados por la compañia, los más destacados son: 
+
+### IA y Aprendizaje automático:
+- Vision AI: Permite extraer información de imagenes en la nube o camaras, siempre y cuando estas almacenene sus datos en los almacenes de google.
+- Cloud Translation: Traduce en tiempo real parrafos de documentos o sitios web, si es necesario, estas traducciones pueden ser almacenadas en lagunas de datos o servidores. 
+- Text-to-Speech: convierte en audio información ya sea de documentos o sitios webs para su posterior alamcenamiento.
+### AI Plataform y aceleradores:
+- AI Plataform Notebooks: Almacenamiento masivo de información, este servico emplea *Google Cloud*, para el almacenamiento de información y *Compute Engine* para su posterior procesamiento 
+-  TensorFlow Enterprise: Asistente Empresarial que permite manejar de mejor manera los serviocios involucradas con las tecnologias AI (Inteligencia Artificial)
+Gestion de APIS: 
+- Cloud Endpoints: Encargado de controlar el inicio y las terminaciones a llamadas de APIS. El servicio es gratuito hasta que las terminaciones por API sean mayores a dos millones por mes 
+- Apigee: Plataforma de gestión para el ciclo de vida de APIS 
+### Analíticas de Datos:
+- BigQuery: Plataforma de análissi de datos sin servidor  
+- Data Catalog: Almacenamiento de metadatos con facilidad para el empleo de APIS para el comsumo de los mismos 
