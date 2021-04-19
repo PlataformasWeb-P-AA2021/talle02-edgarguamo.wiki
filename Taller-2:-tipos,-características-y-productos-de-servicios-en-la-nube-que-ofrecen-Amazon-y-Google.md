@@ -4,7 +4,7 @@ Amazon y Google son dos de las más grandes empresas que han incursionado en el 
 
 
 La propia compañía denomina a AWS como: 
->¨una plataforma en la nube más adapta en el mundo, la cual al ofrecer más de 200 servicios integrales de centro de datos a nivel global.¨. (s.f. Amazon).
+>¨Plataforma en la nube más adaptada en el mundo, la cual ofrece más de 200 servicios integrales de centro de datos a nivel global¨. (s.f. Amazon).
 
 Su sistema se basa en servir un servicio adaptativo que se moldea a las necesidades del consumidor en función de que tanto tiempo, recursos y conocimiento posea. 
 
