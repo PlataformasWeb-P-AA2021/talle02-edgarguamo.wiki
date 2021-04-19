@@ -34,15 +34,14 @@ Análisis:
 ### Lago de Datos:
 Los siguientes servicios se basan en el almacenamiento y organización de datos 
 #### Almacenamiento de objetos: 
-- Amazon S3
-- AWS Lake information
+- AWS Lake information: Facilita el empleo y depuración de lagunas de datos 
 #### Copias de seguridad y archivos 
-- Amazon S3 Gacier 
-- AWS Backup
+- Amazon S3 Gacier: Clases de almacenamiento propias de Amazon.
+- AWS Backup: Centralizar y automatizar protocolos de seguridad para los datos entre los diferentes servicios de AWS
 #### Catálgo de Datos
-- AWS Glue
+- AWS Glue: Integración de datos sin servidores 
 #### Datos de Terceros 
-- AS Data Exchange 
+- AS Data Exchange: Acceso a lagos de datos y uso de información de terceros 
 ### Analisis predictivo y aprendizaje automatico
 - Amazon Sage Maker
 
